@@ -1,0 +1,13 @@
+{
+  "model_file": "models/wingbeat_bilstm.keras",
+  "dengue_threshold": 0.12,
+  "uncertain_below": 0.6,
+  "test_metrics": {
+    "species accuracy %": 88.8,
+    "balanced species accuracy %": 87.4,
+    "genus accuracy %": 93.5,
+    "dengue-vector recall %": 95.0,
+    "dengue-vector precision %": 89.9,
+    "dengue-vector F1 %": 92.4
+  }
+}

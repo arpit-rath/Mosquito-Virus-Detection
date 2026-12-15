@@ -1,0 +1,5 @@
+model (test set),species accuracy %,balanced species accuracy %,genus accuracy %,dengue-vector recall %,dengue-vector precision %,dengue-vector F1 %
+wingbeat_bilstm,88.8,87.4,93.5,89.2,95.3,92.1
+lstm,87.4,86.6,92.5,87.5,94.5,90.9
+bilstm_noaug,87.4,85.6,92.3,88.6,93.6,91.1
+simplernn,63.9,62.3,69.8,39.7,72.7,51.3

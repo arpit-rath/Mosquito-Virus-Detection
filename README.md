@@ -55,3 +55,31 @@ kaggle datasets download potamitis/wingbeats -p data/raw
 ```
 
 Then run the notebooks in order, `01` to `04`.
+
+## Results
+
+All numbers are on the **held-out test set**: 42,114 clips from recording sessions never seen during training or validation.
+
+| Model | Parameters | Species accuracy | Balanced accuracy | Genus accuracy | Dengue-vector recall | Dengue-vector precision |
+|---|---|---|---|---|---|---|
+| **Stacked BiLSTM (final)** | 370,630 | **88.8%** | **87.4%** | **93.5%** | 89.2% | 95.3% |
+| Single LSTM | 107,462 | 87.4% | 86.6% | 92.5% | 87.5% | 94.5% |
+| BiLSTM without augmentation | 370,630 | 87.4% | 85.6% | 92.3% | 88.6% | 93.6% |
+| SimpleRNN | 12,806 | 63.9% | 62.3% | 69.8% | 39.7% | 72.7% |
+
+Dengue-vector columns use a probability threshold of 0.5. The app uses a threshold of **0.12**, chosen on the validation set to catch as many dengue mosquitoes as possible while keeping at least 90% of alerts correct. On the test set it **catches 95.0% of dengue mosquitoes, with 89.9% of alerts correct**.
+
+Per species (final model):
+
+| Species | Precision | Recall | F1 |
+|---|---|---|---|
+| *Ae. aegypti* | 93.6% | 85.1% | 89.2% |
+| *Ae. albopictus* | 80.0% | 85.3% | 82.6% |
+| *An. arabiensis* | 63.8% | 78.2% | 70.3% |
+| *An. gambiae* | 89.7% | 87.4% | 88.5% |
+| *C. pipiens* | 86.6% | 92.4% | 89.4% |
+| *C. quinquefasciatus* | 94.4% | 96.1% | 95.2% |
+
+Most errors are between sibling species of the same genus, mainly *An. arabiensis* vs *An. gambiae*. Confusing the two *Aedes* species does not affect the dengue verdict, because both are dengue vectors.
+
+![Species confusion matrix](reports/08_confusion_species.png)

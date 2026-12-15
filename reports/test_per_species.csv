@@ -1,0 +1,7 @@
+species,test clips,precision %,recall %,F1 %
+Ae. aegypti,12840,93.6,85.1,89.2
+Ae. albopictus,3100,80.0,85.3,82.6
+An. arabiensis,2900,63.8,78.2,70.3
+An. gambiae,7474,89.7,87.4,88.5
+C. pipiens,4600,86.6,92.4,89.4
+C. quinquefasciatus,11200,94.4,96.1,95.2
