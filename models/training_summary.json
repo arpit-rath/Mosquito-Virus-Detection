@@ -1,0 +1,62 @@
+{
+  "final_model": "models/wingbeat_bilstm.keras",
+  "train_clips": 123880,
+  "val_clips": 41952,
+  "train_cap_per_class": 25000,
+  "batch": 256,
+  "quick_run": false,
+  "rnn_input": [
+    79,
+    64
+  ],
+  "results": [
+    {
+      "model": "wingbeat_bilstm",
+      "parameters": 370630,
+      "epochs run": 27,
+      "best epoch": 19,
+      "minutes": 14.5,
+      "species accuracy %": 88.6,
+      "balanced species accuracy %": 87.3,
+      "genus accuracy %": 93.7,
+      "dengue-vector recall %": 89.8,
+      "dengue-vector precision %": 95.3
+    },
+    {
+      "model": "simplernn",
+      "parameters": 12806,
+      "epochs run": 20,
+      "best epoch": 18,
+      "minutes": 9.9,
+      "species accuracy %": 64.3,
+      "balanced species accuracy %": 62.8,
+      "genus accuracy %": 71.9,
+      "dengue-vector recall %": 42.0,
+      "dengue-vector precision %": 74.8
+    },
+    {
+      "model": "lstm",
+      "parameters": 107462,
+      "epochs run": 20,
+      "best epoch": 20,
+      "minutes": 4.7,
+      "species accuracy %": 87.1,
+      "balanced species accuracy %": 86.0,
+      "genus accuracy %": 92.9,
+      "dengue-vector recall %": 88.5,
+      "dengue-vector precision %": 94.7
+    },
+    {
+      "model": "bilstm_noaug",
+      "parameters": 370630,
+      "epochs run": 15,
+      "best epoch": 7,
+      "minutes": 7.9,
+      "species accuracy %": 87.0,
+      "balanced species accuracy %": 85.1,
+      "genus accuracy %": 92.7,
+      "dengue-vector recall %": 89.5,
+      "dengue-vector precision %": 93.5
+    }
+  ]
+}
