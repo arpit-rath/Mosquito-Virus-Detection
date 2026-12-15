@@ -1,0 +1,80 @@
+{
+  "sample_rate": 8000,
+  "n_samples": 5000,
+  "species": [
+    "Ae. aegypti",
+    "Ae. albopictus",
+    "An. arabiensis",
+    "An. gambiae",
+    "C. pipiens",
+    "C. quinquefasciatus"
+  ],
+  "details": {
+    "Ae. aegypti": {
+      "common_name": "Yellow fever mosquito",
+      "genus": "Aedes",
+      "dengue_vector": true,
+      "diseases": [
+        "Dengue",
+        "Zika",
+        "Chikungunya",
+        "Yellow fever"
+      ],
+      "habits": "Bites mainly in the daytime. Breeds in clean stored water in and around homes: buckets, coolers, flower pots, water tanks."
+    },
+    "Ae. albopictus": {
+      "common_name": "Asian tiger mosquito",
+      "genus": "Aedes",
+      "dengue_vector": true,
+      "diseases": [
+        "Dengue",
+        "Chikungunya",
+        "Zika"
+      ],
+      "habits": "Bites in the daytime, mostly outdoors. Breeds in tyres, tree holes, plant containers and garden debris."
+    },
+    "An. arabiensis": {
+      "common_name": "Anopheles arabiensis",
+      "genus": "Anopheles",
+      "dengue_vector": false,
+      "diseases": [
+        "Malaria"
+      ],
+      "habits": "Bites mainly at night, indoors and outdoors. Breeds in sunlit, shallow pools of water."
+    },
+    "An. gambiae": {
+      "common_name": "Anopheles gambiae",
+      "genus": "Anopheles",
+      "dengue_vector": false,
+      "diseases": [
+        "Malaria"
+      ],
+      "habits": "Bites at night, mostly indoors. Breeds in small temporary pools and puddles."
+    },
+    "C. pipiens": {
+      "common_name": "Common house mosquito",
+      "genus": "Culex",
+      "dengue_vector": false,
+      "diseases": [
+        "West Nile virus"
+      ],
+      "habits": "Bites at dusk and at night. Breeds in stagnant, often polluted water."
+    },
+    "C. quinquefasciatus": {
+      "common_name": "Southern house mosquito",
+      "genus": "Culex",
+      "dengue_vector": false,
+      "diseases": [
+        "Lymphatic filariasis",
+        "West Nile virus"
+      ],
+      "habits": "Bites at night. Breeds in drains, sewage and polluted stagnant water."
+    }
+  },
+  "dengue_prevention": [
+    "Empty, scrub or cover anything that holds water at least once a week",
+    "Use mosquito repellent and wear long sleeves, especially in the daytime",
+    "Use window screens and bed nets",
+    "See a doctor if you get a high fever with severe headache, eye or joint pain"
+  ]
+}
