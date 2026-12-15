@@ -1,0 +1,23 @@
+# Dataset files (rebuilt from Kaggle with notebooks/01_data_prep.ipynb)
+data/
+
+# Comparison models (recreated by notebooks/03_train.ipynb); only the app model is tracked
+models/*.keras
+!models/wingbeat_bilstm.keras
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Editors / OS
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Credentials
+kaggle.json
+access_token
+.streamlit/secrets.toml
