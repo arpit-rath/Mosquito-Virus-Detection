@@ -27,6 +27,7 @@ The dataset (about 4 GB) is **not stored in this repository**. Download it as de
 │   ├── 02_eda.ipynb           # exploratory data analysis
 │   ├── 03_train.ipynb         # BiLSTM training + comparison models
 │   └── 04_evaluate.ipynb      # test-set evaluation
+├── app.py                     # Streamlit web app
 ├── models/                    # trained model and settings used by the app
 ├── reports/                   # figures and result tables
 ├── samples/                   # demo clips from the test split
@@ -83,3 +84,23 @@ Per species (final model):
 Most errors are between sibling species of the same genus, mainly *An. arabiensis* vs *An. gambiae*. Confusing the two *Aedes* species does not affect the dengue verdict, because both are dengue vectors.
 
 ![Species confusion matrix](reports/08_confusion_species.png)
+
+## Run the app
+
+```bash
+source ~/venvs/wingbeat/bin/activate
+streamlit run app.py
+```
+
+Then open http://localhost:8501. Try one of the demo clips, or upload a `.wav`, `.flac` or `.ogg` recording of a mosquito in flight. Any sample rate works, and long recordings are analysed in overlapping 0.625 s windows whose predictions are averaged.
+
+The app shows:
+
+- a dengue verdict: 🔴 detected, 🟠 possible, or 🟢 not a dengue vector
+- a warning when the model is not confident
+- the probability of every species, with the diseases each spreads and its habits
+- dengue prevention tips and the spectrogram the model analysed
+
+The model was trained on optical-sensor recordings. Ordinary microphone recordings sound different, so results on them are less reliable.
+
+*Educational project. Not a substitute for expert mosquito identification or medical advice.*
